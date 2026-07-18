@@ -113,7 +113,7 @@ VCD info: dumpfile sim_build/pipelined_core.vcd opened for output.
 To analyze pipeline stage transitions, forwarding multiplexer selections, and stall/flush signal timing, open the generated Value Change Dump (`.vcd`) file in GTKWave:
 
 ```bash
-gtkwave sim_build/pipelined_core.vcd &
+gtkwave sim_build/pipelined_core.vcd 
 ```
 
 ---
