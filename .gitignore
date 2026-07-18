@@ -1,0 +1,4 @@
+sim_build/
+*.vcd
+*.log
+.DS_Store

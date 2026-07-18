@@ -1,0 +1,7 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1782379261" />
+    <testcase name="test_decode_imm_inst" classname="test_inst_data_arbiter" file="/home/wishuser/wish25-course/3_riscv/sim_submodules/test_inst_data_arbiter.py" lineno="8" time="0.05607485771179199" sim_time_ns="1000.001" ratio_time="17833.32211273199" />
+    <testcase name="test_inferred_latch" classname="test_inst_data_arbiter" file="/home/wishuser/wish25-course/3_riscv/sim_submodules/test_inst_data_arbiter.py" lineno="54" time="0.05453944206237793" sim_time_ns="1000.001" ratio_time="18335.372753837073" />
+  </testsuite>
+</testsuites>
